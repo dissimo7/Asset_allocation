@@ -2,7 +2,7 @@ name: weekly-portfolio-report
 
 on:
   schedule:
-    - cron: "0 12 * * 1"    # Mondays 12:00 UTC = 7:00 AM Bogotá (best-effort timing)
+    - cron: "5 0 * * 1"     # 00:05 UTC Monday = 7:05 PM Sunday Bogotá (best-effort timing)
   workflow_dispatch: {}       # lets you run it manually from the Actions tab
 
 jobs:
