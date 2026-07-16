@@ -19,7 +19,7 @@
     },
     "ETF Indices amplios": {
       "email_group": "ETFs", "asset_class": "us_stocks", "total_capital": 1000000, "window": 90,
-      "tickers": ["CSPX.L", "EQAC.L", "SMH", "JETS"]
+      "tickers": ["SPY", "QQQ", "SMH", "JETS"]
     },
     "ETF Regionales": {
       "email_group": "ETFs", "asset_class": "us_stocks", "total_capital": 1000000, "window": 90,
