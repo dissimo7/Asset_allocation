@@ -1,0 +1,65 @@
+{
+  "period": "2y",
+  "groups": {
+    "US Tech 1": {
+      "email_group": "US Stocks", "asset_class": "us_stocks", "total_capital": 1000000, "window": 90,
+      "tickers": ["NVDA", "MSFT", "GOOGL", "AMZN", "META"]
+    },
+    "US Tech 2": {
+      "email_group": "US Stocks", "asset_class": "us_stocks", "total_capital": 1000000, "window": 90,
+      "tickers": ["AAPL", "TSLA", "UBER", "HIVE"]
+    },
+    "US Bancos y financieras": {
+      "email_group": "US Stocks", "asset_class": "us_stocks", "total_capital": 1000000, "window": 90,
+      "tickers": ["BRK-B", "JPM", "BAC", "C", "NU"]
+    },
+    "US Salud": {
+      "email_group": "US Stocks", "asset_class": "us_stocks", "total_capital": 1000000, "window": 90,
+      "tickers": ["JNJ", "PFE", "GEHC"]
+    },
+    "ETF Indices amplios": {
+      "email_group": "ETFs", "asset_class": "us_stocks", "total_capital": 1000000, "window": 90,
+      "tickers": ["CSPX.L", "EQAC.L", "SMH", "JETS"]
+    },
+    "ETF Regionales": {
+      "email_group": "ETFs", "asset_class": "us_stocks", "total_capital": 1000000, "window": 90,
+      "tickers": ["IJPA.L", "EIMI.L", "IWVL.L"]
+    },
+    "ETF Mineras": {
+      "email_group": "ETFs", "asset_class": "us_stocks", "total_capital": 1000000, "window": 90,
+      "tickers": ["GDX", "COPX", "URA", "LIT"]
+    },
+    "ETF Tecnologia y energia": {
+      "email_group": "ETFs", "asset_class": "us_stocks", "total_capital": 1000000, "window": 90,
+      "tickers": ["SUAS.L", "ISAC.L", "RBOT.L", "INRA.L"]
+    },
+    "CO Bancos": {
+      "email_group": "CO Stocks", "asset_class": "co_stocks", "total_capital": 1000000, "window": 90,
+      "tickers": ["PFCIBEST.CL", "BOGOTA.CL", "PFDAVIGRP.CL", "BHI.CL"]
+    },
+    "CO Holdings financieros": {
+      "email_group": "CO Stocks", "asset_class": "co_stocks", "total_capital": 1000000, "window": 90,
+      "tickers": ["PFAVAL.CL", "PFGRUPSURA.CL", "GRUBOLIVAR.CL", "PFCORFICOL.CL"]
+    },
+    "CO Recursos naturales": {
+      "email_group": "CO Stocks", "asset_class": "co_stocks", "total_capital": 1000000, "window": 90,
+      "tickers": ["ECOPETROL.CL", "PROMIGAS.CL", "TERPEL.CL", "MINEROS.CL"]
+    },
+    "CO Utilities y transmision": {
+      "email_group": "CO Stocks", "asset_class": "co_stocks", "total_capital": 1000000, "window": 90,
+      "tickers": ["ISA.CL", "GEB.CL", "CELSIA.CL"]
+    },
+    "CO Cemento y construccion": {
+      "email_group": "CO Stocks", "asset_class": "co_stocks", "total_capital": 1000000, "window": 90,
+      "tickers": ["PFGRUPOARG.CL", "PFCEMARGOS.CL", "CONCONCRET.CL"]
+    },
+    "CO ETFs": {
+      "email_group": "CO Stocks", "asset_class": "co_stocks", "total_capital": 1000000, "window": 90,
+      "tickers": ["ICOLCAP.CL", "HCOLSEL.CL", "PEI.CL", "BVC.CL"]
+    },
+    "Cripto": {
+      "email_group": "Cripto", "asset_class": "crypto", "total_capital": 437701, "window": 90,
+      "tickers": ["BTC-USD", "ETH-USD", "SOL-USD", "XRP-USD", "LINK-USD"]
+    }
+  }
+}
