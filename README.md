@@ -156,6 +156,27 @@ weekly runner reuses the compute layer and renders headlessly).
 Secrets are read from environment variables at runtime and never appear in the
 code or the repository, so the repo is safe to make public.
 
+## Configuration
+
+`config.json` is the only file you edit to change what runs. Each entry under
+`groups` is an **independent portfolio** with its own capital and settings:
+
+```json
+"US Tech 1": {
+  "email_group": "US Stocks",   // which email this group is reported in
+  "asset_class": "us_stocks",   // controls annualization (365 vs 252) and FX
+  "total_capital": 1000000,
+  "window": 90,
+  "tickers": ["NVDA", "MSFT", "GOOGL", "AMZN", "META"]
+}
+```
+
+- `asset_class` (`crypto` | `us_stocks` | `co_stocks`) sets the math: 365 vs 252
+  trading days and whether prices convert to COP.
+- `email_group` sets delivery: groups are bucketed by this label and **one email
+  is sent per bucket** (e.g. all "US Stocks" groups arrive in one message, all
+  "ETFs" in another). Change the labels to change how many emails you get.
+
 ## Usage
 
 - **Automatic:** Mondays at 12:00 UTC (7:00 AM Bogota). Monday runs pick up the
@@ -196,4 +217,4 @@ currency handling, and the report renderer.
 
 This project is a personal research and engineering exercise. It does not
 constitute investment advice, and nothing here is a recommendation to buy or
-sell any asset.
+sell any asset. No warranty is provided. Use at your own risk.
