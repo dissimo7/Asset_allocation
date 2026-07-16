@@ -1,3 +1,9 @@
+## License
+
+Source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE.md):
+free to view, study, and use for noncommercial purposes; commercial use is not
+permitted.
+
 # Weekly Portfolio Signals
 
 A small, tested engine that ranks a set of assets by risk-adjusted performance,
