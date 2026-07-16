@@ -22,7 +22,7 @@ from dataclasses import dataclass
 from datetime import datetime, timedelta
 
 
-ALPHA = 0.0881
+ALPHA = 0.0445
 PLOT_DAYS = 30
 DEFAULT_PERIOD = "6mo"
 ZSCORE_WEEKS = 30
