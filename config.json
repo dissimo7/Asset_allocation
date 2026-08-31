@@ -59,7 +59,7 @@
     },
     "Cripto": {
       "email_group": "Cripto", "asset_class": "crypto", "total_capital": 437701, "window": 90,
-      "tickers": ["BTC-USD", "ETH-USD", "SOL-USD", "XRP-USD", "LINK-USD"]
+      "tickers": ["BTC-USD", "ETH-USD", "SOL-USD", "XRP-USD", "LINK-USD", "SUI20947-USD", "HYPE32196-USD"]
     }
   }
 }
