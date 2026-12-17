@@ -17,13 +17,17 @@
       "email_group": "US Stocks", "asset_class": "us_stocks", "total_capital": 1000000, "window": 90,
       "tickers": ["JNJ", "PFE", "GEHC"]
     },
+    "US LatAm": {
+      "email_group": "US Stocks", "asset_class": "us_stocks", "total_capital": 1000000, "window": 90,
+      "tickers": ["LTM", "SQM", "PBR"]
+    },
     "ETF Indices amplios": {
       "email_group": "ETFs", "asset_class": "us_stocks", "total_capital": 1000000, "window": 90,
       "tickers": ["SPY", "QQQ", "SMH", "JETS"]
     },
     "ETF Regionales": {
       "email_group": "ETFs", "asset_class": "us_stocks", "total_capital": 1000000, "window": 90,
-      "tickers": ["IJPA.L", "EIMI.L", "IWVL.L"]
+      "tickers": ["IJPA.L", "EIMI.L", "IWVL.L", "IDSE.AS"]
     },
     "ETF Mineras": {
       "email_group": "ETFs", "asset_class": "us_stocks", "total_capital": 1000000, "window": 90,
@@ -53,13 +57,25 @@
       "email_group": "CO Stocks", "asset_class": "co_stocks", "total_capital": 1000000, "window": 90,
       "tickers": ["PFGRUPOARG.CL", "PFCEMARGOS.CL", "CONCONCRET.CL"]
     },
-    "CO ETFs": {
+    "CO ETFs e inmobiliarios": {
       "email_group": "CO Stocks", "asset_class": "co_stocks", "total_capital": 1000000, "window": 90,
-      "tickers": ["ICOLCAP.CL", "HCOLSEL.CL", "PEI.CL", "BVC.CL"]
+      "tickers": ["ICOLCAP.CL", "HCOLSEL.CL", "PEI.CL", "TIN.CL"]
+    },
+    "CO Consumo, telecom y mercado": {
+      "email_group": "CO Stocks", "asset_class": "co_stocks", "total_capital": 1000000, "window": 90,
+      "tickers": ["EXITO.CL", "ETB.CL", "BVC.CL", "NUAMCO.CL"]
     },
     "Cripto": {
       "email_group": "Cripto", "asset_class": "crypto", "total_capital": 437701, "window": 90,
-      "tickers": ["BTC-USD", "ETH-USD", "SOL-USD", "XRP-USD", "LINK-USD", "SUI20947-USD", "HYPE32196-USD"]
+      "tickers": ["BTC-USD", "ETH-USD", "SOL-USD", "XRP-USD", "LINK-USD", "SUI20947-USD", "HYPE32196-USD", "PAXG-USD"]
+    },
+    "Forex y volatilidad": {
+      "email_group": "Cripto", "asset_class": "us_stocks", "total_capital": 1000000, "window": 90,
+      "tickers": ["DX-Y.NYB", "USDCOP=X", "EURCOP=X", "^VIX"]
+    },
+    "Commodities": {
+      "email_group": "Cripto", "asset_class": "us_stocks", "total_capital": 1000000, "window": 90,
+      "tickers": ["BZ=F", "GC=F"]
     }
   }
 }
