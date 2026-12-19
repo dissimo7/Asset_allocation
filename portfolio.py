@@ -186,7 +186,11 @@ def compute_prices(all_closes, effective_date, asset_class, fx_rate, convert_to_
     COP    = native converted via fx_rate for the tickers selected by asset_class.
     If convert_to_cop is False (or no fx_rate), COP == native.
     """
-    price_native = all_closes.loc[effective_date].dropna().copy()
+    # Use each ticker's most recent close on/before effective_date, not just the
+    # single shared bar: tickers that didn't trade exactly on effective_date
+    # (holidays, cross-exchange calendars, emerging-market data lag) would
+    # otherwise be dropped here and silently get a NaN price / 0 allocation.
+    price_native = all_closes.loc[:effective_date].ffill().iloc[-1].dropna().astype(float).copy()
     price_cop = price_native.copy()
 
     if convert_to_cop and fx_rate is not None:
